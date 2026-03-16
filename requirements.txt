@@ -1,0 +1,13 @@
+redis>=4.5.0
+python-dotenv>=1.0.0
+requests>=2.31.0
+pandas>=2.0.0
+decimal  # built-in but keep for clarity
+solders>=0.18.0  # optional: Solana on-chain verification
+jsonlines
+numpy
+scikit-learn
+# trl and datasets used later for RLHF
+trl
+datasets
+streamlit  # for dashboard
